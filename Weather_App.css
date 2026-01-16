@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Form */
+.weather_form {
+    margin-top: 40px;
+    display: flex;
+    gap: 12px;
+}
+
+/* Input */
+.cityInput {
+    padding: 12px 14px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    width: 280px;
+    background-color: #020617;
+    color: #f8fafc;
+}
+
+.cityInput::placeholder {
+    color: #94a3b8;
+}
+
+/* Button */
+button[type="submit"] {
+    padding: 12px 22px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out ;
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+    scale: 1.05;
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Card */
+.card {
+    margin-top: 35px;
+    background-color: #020617;
+    padding: 40px 50px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    min-width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Headings */
+h1 {
+    margin: 0 0 20px 0;
+    letter-spacing: 1px;
+}
+
+/* Text */
+p {
+    font-size: 1.3rem;
+    margin: 6px 0;
+}
+
+/* Main Values */
+.cityDisplay,
+.tempDisplay {
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 18px;
+}
+
+.humidityDisplay {
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.descDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.6rem;
+    color: #e5e7eb;
+}
+
+
+.weatherEmoji {
+    margin: 10px 0;
+    font-size: 6rem;
+}
+
+.errorDisplay {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ef4444;
+}
